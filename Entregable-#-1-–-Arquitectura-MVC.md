@@ -62,19 +62,19 @@ Permite explorar productos según el espacio del hogar al que pertenecen, como s
 ### 1. Página de inicio
 Página principal de la tienda, desde la cual el usuario puede acceder al catálogo, realizar búsquedas y explorar los productos disponibles.
 
-<img width="2930" height="1434" alt="image" src="https://github.com/user-attachments/assets/1dddd33a-58fa-40f0-b694-50de9790da6a" />
+<img width="1341" height="628" alt="image" src="https://github.com/user-attachments/assets/85941ee9-59ee-487c-890f-fe4ef5d8f15b" />
 
 
 ### 2. Catálogo de productos
-Sección donde el usuario puede visualizar los productos disponibles, realizar búsquedas y seleccionar productos para comparar.
+Sección donde el usuario puede visualizar los productos disponibles, realizar búsquedas, comparaciones entre prudctos de la misma categoría y seleccionar productos para comparar.
 
-<img width="2880" height="1170" alt="image" src="https://github.com/user-attachments/assets/aa505efa-cb11-44c4-a845-f28977766b24" />
+<img width="1343" height="629" alt="image" src="https://github.com/user-attachments/assets/5cc0b5f9-50c7-475c-bd20-e81824eb4c33" />
 
 
 ### 3. Ambientes
 Sección donde el usuario puede explorar los productos de acuerdo con los diferentes espacios del hogar, como sala, comedor o habitación.
 
-<img width="2886" height="940" alt="image" src="https://github.com/user-attachments/assets/f63a5754-5366-431c-9c7c-7faab47f5863" />
+<img width="1360" height="630" alt="image" src="https://github.com/user-attachments/assets/95307157-154a-482f-92d2-be66fbc58f45" />
 
 
 
