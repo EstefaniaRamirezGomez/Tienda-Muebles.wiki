@@ -1,3 +1,4 @@
+## Entregable 1
 ### 1. Logo equipo 
 
 <img width="175" height="175" alt="image" src="https://github.com/user-attachments/assets/b710b9ff-38cb-4a7b-af98-85285a8d538a" />
@@ -21,8 +22,8 @@ El proyecto busca ofrecer una experiencia especializada en muebles y decoración
 
 ---
 
-### Funcionalidades interesantes
-#### 1. Búsqueda de productos
+## Funcionalidades interesantes
+### 1. Búsqueda de productos
 
 Permite al usuario buscar productos por su nombre para encontrar rápidamente el mueble o artículo de decoración que necesita.
 
@@ -30,7 +31,7 @@ Permite al usuario buscar productos por su nombre para encontrar rápidamente el
 - `app/Http/Controllers/ProductoController.php` — Línea: pendiente
 - `resources/views/productos/index.blade.php` — Línea: pendiente
 
-#### 2. Comparación de productos
+### 2. Comparación de productos
 
 Permite seleccionar entre 2 y 3 productos de una misma categoría para comparar sus características y facilitar la elección del usuario.
 
@@ -38,7 +39,7 @@ Permite seleccionar entre 2 y 3 productos de una misma categoría para comparar 
 - `app/Http/Controllers/ProductoController.php` — Línea: pendiente
 - `resources/views/productos/comparar.blade.php` — Línea: pendiente
 
-#### 3. Productos destacados
+### 3. Productos destacados
 
 Permite mostrar productos destacados de la tienda para facilitar que los usuarios encuentren productos relevantes.
 
@@ -46,7 +47,7 @@ Permite mostrar productos destacados de la tienda para facilitar que los usuario
 - `app/Http/Controllers/ProductoController.php` — Línea: pendiente
 - `resources/views/productos/destacados.blade.php` — Línea: pendiente
 
-#### 4. Recomendaciones por ambiente
+### 4. Recomendaciones por ambiente
 
 Permite explorar productos según el espacio del hogar al que pertenecen, como sala, comedor o habitación.
 
@@ -56,21 +57,21 @@ Permite explorar productos según el espacio del hogar al que pertenecen, como s
 
 ---
 
-### Pantallazos
+## Pantallazos
 
-#### 1. Página de inicio
+### 1. Página de inicio
 Página principal de la tienda, desde la cual el usuario puede acceder al catálogo, realizar búsquedas y explorar los productos disponibles.
 
 <img width="2930" height="1434" alt="image" src="https://github.com/user-attachments/assets/1dddd33a-58fa-40f0-b694-50de9790da6a" />
 
 
-#### 2. Catálogo de productos
+### 2. Catálogo de productos
 Sección donde el usuario puede visualizar los productos disponibles, realizar búsquedas y seleccionar productos para comparar.
 
 <img width="2880" height="1170" alt="image" src="https://github.com/user-attachments/assets/aa505efa-cb11-44c4-a845-f28977766b24" />
 
 
-#### 3. Ambientes
+### 3. Ambientes
 Sección donde el usuario puede explorar los productos de acuerdo con los diferentes espacios del hogar, como sala, comedor o habitación.
 
 <img width="2886" height="940" alt="image" src="https://github.com/user-attachments/assets/f63a5754-5366-431c-9c7c-7faab47f5863" />
