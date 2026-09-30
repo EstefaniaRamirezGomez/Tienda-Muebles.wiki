@@ -77,6 +77,7 @@ Tambien separamos las secciones del sistema porque la tienda y el panel de admin
 
 ### Estilo uniforme
 Por último mantenemos un estilo uniforme en todo el proyecto. Usamos laravel pint para formatear el código, nombramos variables, funciones y clases, declaramos los tipos de retorno de las funciones y usamos blade con layouts para evitar repetir código en las vistas.
+
 ---
 
 ## Pantallazos
