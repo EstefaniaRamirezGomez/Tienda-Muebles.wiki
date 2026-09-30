@@ -66,10 +66,10 @@ Todas las rutas apuntan a un controlador, tienen un nombre y están agrupadas se
 ### Migraciones y seeders
 Para la base de datos usamos solo migraciones y seeders. Nunca modificamos una migración existente sino que creábamos tablas nuevas si había que cambiar algún dato. Los datos que usamos para hacer pruebas se generaban a través de los seeders. 
 
-### eager loading (with())
+### Consultas eficientes
 Buscamos que las consultas fueran eficientes entonces usamos eager loading que permite cagar relaciones  de manera más eficiente. Las operaciones como promedios y sumas se hicieron directamente en la base de datos. 
 
-### @csrf y middleware
+### Buena seguridad
 Para tener una buena seguridad válida la fosas las entradas que proporciona el usuario, usamos @csrf para proteger los formularios y las contraseñas. Usamos middleware para proteger el panel de administración.
 
 ### Secciones separadas 
