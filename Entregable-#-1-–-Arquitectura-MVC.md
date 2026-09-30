@@ -56,6 +56,28 @@ Permite explorar productos según el espacio del hogar al que pertenecen, como s
 - `resources/views/ambientes/index.blade.php` — Línea: pendiente
 
 ---
+## Buenas practicas 
+### Patron MVC con controladores delgados 
+Los controladores reciben la petición del usuario y se encarga de devolver la vista correspondiente. La lógica de negocio está en los modelos calcularTotal, estDisponible y esAdmin. 
+
+### Rutas ordenadas 
+Todas las rutas apuntan a un controlador, tienen un nombre y están agrupadas según el recurso al que pertenecen.  Desde las vistas usamos route para acceder a ellas en vez de escribir las URL directamente. 
+
+### Migraciones y seeders
+Para la base de datos usamos solo migraciones y seeders. Nunca modificamos una migración existente sino que creábamos tablas nuevas si había que cambiar algún dato. Los datos que usamos para hacer pruebas se generaban a través de los seeders. 
+
+### eager loading (with())
+Buscamos que las consultas fueran eficientes entonces usamos eager loading que permite cagar relaciones  de manera más eficiente. Las operaciones como promedios y sumas se hicieron directamente en la base de datos. 
+
+### @csrf y middleware
+Para tener una buena seguridad válida la fosas las entradas que proporciona el usuario, usamos @csrf para proteger los formularios y las contraseñas. Usamos middleware para proteger el panel de administración.
+
+### Secciones separadas 
+Tambien separamos las secciones del sistema porque la tienda y el panel de administración tienen controladores y layouts diferentes entonces cada parte del proyecto tiene sus propias responsabilidades y no mezclamos la lógica de administración con la de la tienda. 
+
+### Estilo uniforme
+Por último mantenemos un estilo uniforme en todo el proyecto. Usamos laravel pint para formatear el código, nombramos variables, funciones y clases, declaramos los tipos de retorno de las funciones y usamos blade con layouts para evitar repetir código en las vistas.
+---
 
 ## Pantallazos
 
