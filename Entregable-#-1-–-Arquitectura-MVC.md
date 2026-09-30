@@ -58,7 +58,7 @@ Permite explorar productos según el espacio del hogar al que pertenecen, como s
 ---
 ## Buenas practicas 
 ### Patron MVC con controladores delgados 
-Los controladores reciben la petición del usuario y se encarga de devolver la vista correspondiente. La lógica de negocio está en los modelos calcularTotal, estDisponible y esAdmin. 
+Los controladores reciben la petición del usuario y se encarga de devolver la vista correspondiente. La lógica de negocio está en los modelos calcularTotal, estaDisponible y esAdmin. 
 
 ### Rutas ordenadas 
 Todas las rutas apuntan a un controlador, tienen un nombre y están agrupadas según el recurso al que pertenecen.  Desde las vistas usamos route para acceder a ellas en vez de escribir las URL directamente. 
